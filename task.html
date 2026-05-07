@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Session 3 Task</title>
+
+    <style>
+        /* Body */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        /* Header */
+        header {
+            background-color: #1e293b;
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+
+            font-size: 30px;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #334155;
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 40px;
+
+            padding: 15px;
+        }
+
+        nav div {
+            color: white;
+            font-size: 18px;
+        }
+
+        /* Main Section */
+        section {
+            width: 80%;
+
+            margin: 40px auto;
+
+            background-color: white;
+
+            padding: 30px;
+
+            border-radius: 15px;
+
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Title */
+        .title {
+            text-align: center;
+        }
+
+        .title h1 {
+            color: #0f172a;
+        }
+
+        .title p {
+            color: #64748b;
+        }
+
+        /* Form */
+        form {
+            width: 60%;
+
+            margin: 30px auto;
+
+            display: flex;
+            flex-direction: column;
+
+            gap: 10px;
+        }
+
+        /* Inputs */
+        input,
+        select,
+        textarea,
+        button {
+            padding: 10px;
+
+            border-radius: 8px;
+
+            border: 1px solid #ccc;
+        }
+
+        /* Button */
+        button {
+            background-color: #2563eb;
+            color: white;
+
+            border: none;
+
+            font-size: 18px;
+        }
+
+        /* Cards Container */
+        .cards {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            margin-top: 40px;
+        }
+
+        /* Card */
+        .card {
+            width: 200px;
+
+            background-color: #e2e8f0;
+
+            padding: 20px;
+
+            border-radius: 15px;
+
+            box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #0f172a;
+        }
+
+        .card p {
+            color: #475569;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e293b;
+            color: white;
+
+            text-align: center;
+
+            padding: 15px;
+
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        Frontend Session Task
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <div>Home</div>
+        <div>About</div>
+        <div>Profile</div>
+        <div>Contact</div>
+    </nav>
+
+    <!-- Main Section -->
+    <section>
+
+        <!-- Title -->
+        <div class="title">
+
+            <h1>Registration Form</h1>
+
+            <p>
+                HTML + CSS + Flexbox
+            </p>
+
+        </div>
+
+        <!-- Form -->
+        <form>
+
+            <!-- Name -->
+            <input type="text" placeholder="Enter Your Name">
+
+            <!-- Email -->
+            <input type="email" placeholder="Enter Your Email">
+
+            <!-- Password -->
+            <input type="password" placeholder="Enter Password">
+
+            <!-- Age -->
+            <input type="number" placeholder="Enter Age">
+
+            <!-- Gender -->
+            <label>Gender:</label>
+
+            <div>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+            <!-- Skills -->
+            <label>Skills:</label>
+
+            <div>
+                <input type="checkbox"> HTML
+                <input type="checkbox"> CSS
+                <input type="checkbox"> JavaScript
+            </div>
+
+            <!-- Country -->
+            <select>
+                <option>Select Country</option>
+                <option>Egypt</option>
+                <option>USA</option>
+            </select>
+
+            <!-- Message -->
+            <textarea rows="4" placeholder="Write Your Message"></textarea>
+
+            <!-- Button -->
+            <button type="submit">
+                Submit
+            </button>
+
+        </form>
+
+        <!-- Cards -->
+        <div class="cards">
+
+            <!-- Card 1 -->
+            <div class="card">
+
+                <h2>HTML</h2>
+
+                <p>
+                    Structure of websites
+                </p>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+
+                <h2>CSS</h2>
+
+                <p>
+                    Styling and design
+                </p>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+
+                <h2>Flexbox</h2>
+
+                <p>
+                    Layout and alignment
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Frontend Course
+    </footer>
+
+</body>
+
+</html>
